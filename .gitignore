@@ -1,0 +1,23 @@
+# macOS system files
+.DS_Store
+
+# Node modules (if using Node.js)
+node_modules/
+
+# Python virtual environments
+venv/
+__pycache__/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Build output
+dist/
+build/
+
+# Kafka data (if any)
+kafka-logs/
